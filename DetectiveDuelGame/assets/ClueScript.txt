@@ -1,0 +1,42 @@
+0 0 0 Awards and achievements from the plant sit displayed on the wall. They’ve recently made a switch to natural gas as a fuel source, rather than traditional coal.
+0 0 1 Filters which previously trapped 90% of carbon dioxide before it reaches the atmosphere have been removed to cut maintenance costs.
+0 1 0 “Working here? It's good pay and I'm always home for dinner, so I can't complain too much.”
+0 1 1 “Working here? Jeez... they have me working holidays all the time, even when we are meant to be shut off for maintenance.”
+0 2 0 You watch a group of workers bustle out the doors, everyone's excited to pack up and go home. All the burners have been shut off at the end of the day to save fuel.
+0 2 1 The people working here and area alike seem drained of life, as multiple burners are constantly running at full output.
+
+1 0 0 The houses in this area have a high EPC rating, meaning minimal energy is used.
+1 0 1 There are high levels of carbon dioxide emissions and high electricity consumption levels.
+1 1 0  “Me and my friends always carpool to school and usually walk to most places, because of how clean and peaceful the area is.”
+1 1 1 “During the day, there's so many cars... but most people leave their house lights on in the evening so I usually play later!”
+1 2 0 The area is bustling with community, children playing, teenagers on bikes and a cleanness to the air.
+1 2 1 Cars race up and down the street. It's smoggy and everyone seems to be cooped up, spending their time inside.
+
+2 0 0 The overall carbon emission levels are negative… which is ideal for a forest.
+2 0 1 The forest seems to have had an uptick in carbon emissions lately.
+2 1 0 “Oh, this forest? It's a great place to go walking.”
+2 1 1 “Today I went on that lovely walk I’ve been planning for ages, and saw a contractor talking about cutting 100 trees in the forest! How awful!”
+2 2 0 The forest is thriving with wildlife, you can hear the rain patter onto the leaves.
+2 2 1 The sunlight hits the freshly chopped tree stumps, the lack of life fills the forest with silence.
+
+3 0 0 The water quality is high, with high oxygen levels in the river.
+3 0 1 The water quality is very low, with low oxygen levels in the river.
+3 1 0 “The rivers teaming with life... I come down to fish here some weekends!”
+3 1 1 “The rivers teaming with life... I mean, I don't see much fish anymore but there's a ton of algae!”
+3 2 0 Variety of different species of fish can be seen in the rivers.
+3 2 1 There’s barely any fish or marine life in the rivers and a thick layer of algae floats on the top.
+
+4 0 0 Reading reveals the factory has cut energy by 30% by switching to renewable power.
+4 0 1 Reading reveals there is a 20% rise in particulate and carbon dioxide emissions.
+4 1 0 “I mean, it’s a bit of an eyesore but it honestly doesn't do much harm. More jobs in the area too.“
+4 1 1 “I saw thick smoke coming from the factory chimneys last night. The smoke drifted into town and several neighbours woke up coughing.”
+4 2 0 Solar panels line the roof of the factory, and the chimneys release only a faint steam.
+4 2 1 Thick dark smoke rises from the chimneys, filling the sky with a dark cloud of smog.
+
+5 0 0 The facility upgraded to an automated sorting line that separates recyclables with 95% accuracy, which reduces landfill waste.
+5 0 1 Documents reveal that 20% of non-recyclable material is being mixed in with recyclables.
+5 1 0 “There's a lot of work involved in this job, kid, but it's good to feel like I'm making a difference.”
+5 1 1 “There's a lot of work involved in this job kid, so when the workload gets too much I just chuck some of it out among the trees! Nobody's complained yet!”
+5 2 0 The waste seems to be managed in an organised, environmentally friendly way. Places like this make the surrounding area so much cleaner.
+5 2 1 For a management facility this place seems… really poorly managed. The waste seems to be overflowing in some areas, spilling outside into the surrounding area.
+
